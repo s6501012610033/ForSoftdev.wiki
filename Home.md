@@ -8,25 +8,34 @@
 # Source Code depository หรือ Source Code Code Control
 ### Github
 ### วิธีการสมัคร (Registration)
-1. เข้าไปที่เว็บไซต์ https://github.com
-![GithubRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/9ea8b4c3-1780-4351-bb20-da386d61542b)
+1. ไปที่เว็บไซต์ [Github](https://github.com/login) แล้วกด Create an account เพื่อสร้างแอคเคาต์ใหม่
+![GithubRegistration1](https://github.com/s6501012610033/ForSoftdev/assets/142330962/6d1f12a7-83b7-4e23-bcd5-ff93b4968f61)
 
-2. กด sign up ด้านมุมขวาบน
-![GithubRegistration2](https://github.com/s6501012610033/softdev/assets/142325369/3947e495-97a2-4e52-b396-ff8e12798719)
+2. กรอก Email, Password, Username ที่ต้องการแล้วเลือกว่าต้องการรับจดหมายทางอีเมลหรือไม่ และหมุนรูปสามมิติให้หันไปทางเดียวกับนิ้วที่ชี้ไป แล้วกด Submit
+![GithubRegistration2](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fef47f9b-862a-4517-8723-1fc7096eb97f)
 
-3. กรอก email, สร้าง password และ username, เลือกว่าจะรับข่าวสารผ่านทาง email หรือไม่, verify, และกด create account
-![GithubRegistration3](https://github.com/s6501012610033/softdev/assets/142325369/96908976-f3d2-4693-9f9f-7b816be6e64d)
+3. กด Create account
+![GithubRegistration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/d6c54bf4-c29e-4480-a681-63eed29b296a)
 
-4. กรอก code ที่จะส่งมาทาง email
-![GithubRegistration4](https://github.com/s6501012610033/softdev/assets/142325369/53e658f0-a102-4798-a375-8d67ea7a4924)
+4. กรอกตัวเลขที่ส่งมาทางอีเมล
+![GithubRegistration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5daae4da-d59a-4dec-b262-94fe4c8938a6)
 
-5. ในส่วนนี้สามารถเลือกตอบ โดยจะเป็นตัวช่วยในการเลือกใข้เครื่องมือ หรือสามารถกด skip personalization ด้านล่างได้
-![GithubRegistration5](https://github.com/s6501012610033/softdev/assets/142325369/00f8cb6a-16e1-46e2-93b4-2cf8e0bd4f09)
+5. เลือกตัวเลือกเพื่อตอบคำถามแล้วกด Continue หรือกด Skip personalization เพื่อข้ามการตอบ
+![GithubRegistration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4e6ce445-fc10-44da-9758-1843942c0507)
 
-6. เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว จะปรากฏหน้าต่างดังรูป  
-![GithubRegistration6](https://github.com/s6501012610033/softdev/assets/142325369/87dafbab-bbf1-4449-a42c-f7bf8d963a18)
+6. เลือก Features ที่สนใจแล้วกด Continue หรือกด Skip personalization เพื่อข้ามการตอบ
+![GithubRegistration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/aaa837e9-a735-4145-9528-faf09fc5612a)
 
-### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+7. เมื่อการสร้างแอคเคาต์เสร็จสิ้นจะปรากฎหน้าต่างดังรูป
+![GithubRegistration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7ca6c1d7-23a2-4fd2-a0d9-a0bd077ce303)
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ
+การ Creat และแชร์ Respiratory กับเพื่อนร่วมทีม
+1. ในหน้า Home
+
+
+
+ 
 การสร้าง wiki
 1. จากหน้า home ให้กด create repository ทางด้านซ้าย
 ![GithubConfiguration1](https://github.com/s6501012610033/softdev/assets/142325369/5a19e9f9-c90c-4dda-aa11-9d35907d17f0)
