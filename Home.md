@@ -30,39 +30,24 @@
 ![GithubRegistration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7ca6c1d7-23a2-4fd2-a0d9-a0bd077ce303)
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ
-การ Creat และแชร์ Respiratory กับเพื่อนร่วมทีม
-1. ในหน้า Home
+การสร้างและแชร์ repository กับเพื่อนร่วมทีม
+1. ในหน้า Home กด Create repository เพื่อสร้าง repository ขึ้นใหม่
+![GithubConfiguration1](https://github.com/s6501012610033/ForSoftdev/assets/142330962/9290e86f-0f18-4c84-99cc-a55b4aa32d5e)
 
+2.พิมพ์ชื่อ repository ที่ต้องการ เลือกเป็น Public แล้วกด Create repository
+![GithubConfiguration2](https://github.com/s6501012610033/ForSoftdev/assets/142330962/86e8d5e1-8003-4b81-bc12-43a94b17b9ad)
 
+3. กด Invite collaborators เพื่อแชร์ repository กับเพื่อนร่วมทีม
+![GithubConfiguration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/e0c4e1ca-2a4a-44cc-a437-f7633d0902d1)
 
- 
-การสร้าง wiki
-1. จากหน้า home ให้กด create repository ทางด้านซ้าย
-![GithubConfiguration1](https://github.com/s6501012610033/softdev/assets/142325369/5a19e9f9-c90c-4dda-aa11-9d35907d17f0)
+4. กด Add people
+![GithubConfiguration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/538054e0-cc1f-4a17-abb2-25081a81af03)
 
-2. เมื่อกดเข้าไปแล้ว กรอก repository name เลือกสร้างแบบ public และกด create repository (หากเป็น private จะไม่สามารถสร้าง wiki ได้)
-![GithubConfiguration2](https://github.com/s6501012610033/softdev/assets/142325369/5414172e-a7eb-48b5-98e6-bb9018b04aa1)
+5. พิมพ์ Username หรืออีเมลของเพื่อนร่วมทีมแล้วกด Add to this repository
+![GithubConfiguration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/446cde0c-c920-4557-b8b9-7b3b2accb557)
 
-3. เมื่อกด create repository จะปรากฏหน้าต่างดังรูป ให้กด wiki
-![GithubConfiguration3](https://github.com/s6501012610033/softdev/assets/142325369/d19a0603-6dde-4e51-bd5d-f2bf170d3a9f)
-
-4. กด create the first page จะปรากฏหน้าต่างดังรูป
-![GithubConfiguration4](https://github.com/s6501012610033/softdev/assets/142325369/c69263b1-c5b9-4eb9-83d7-973aa1dbe694)
-
-5. เมื่อเสร็จสิ้นให้กด save page ที่มุมขวาล่าง
-![GithubConfiguration5](https://github.com/s6501012610033/softdev/assets/142325369/ba6e447d-a53d-409d-a259-4eecf342722a)
-
-6. ในกรณีที่ต้องการเพิ่ม collaborators ให้เลือกเมนู settings
-![GithubConfiguration6](https://github.com/s6501012610033/softdev/assets/142325369/ee7210e8-192e-4615-b1da-e71e4ea5b559)
-
-7. เลือกเมนู collaborators และกด add people
-![GithubConfiguration7](https://github.com/s6501012610033/softdev/assets/142325369/85bc7fc6-0b62-4b9a-a1fd-9d4267321518)
-
-8. ใส่ username/full name/email แล้วกด add
-![GithubConfiguration8](https://github.com/s6501012610033/softdev/assets/142325369/d9ba6d12-3bbb-4666-b5e9-76f954751fb6)
-
-9. Collaborators ที่ถูกส่งคำเชิญไป สามารถกดรับคำเชิญได้ที่เมนู notifications>>inbox
-![GithubConfiguration9](https://github.com/s6501012610033/softdev/assets/142325369/f4cc95c8-2b68-4588-89fc-815cd6b6c1a5)
+6. เมื่อเสร็จสิ้นจะปรากฎเพื่อนร่วมทีมตามรูป
+![GithubConfiguration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/eb54c93d-7118-4540-b53e-5e010132d380)
 
 # Cloud for App Deployment
 ### One drive
