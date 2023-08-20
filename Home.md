@@ -134,35 +134,6 @@
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
-1. สร้างโฟลเดอร์ใหม่ด้วยการคลิกขวาที่ File Explorer ในโลเคชั่นที่ต้องการแล้วกด New >> Folder
-![ReactConfiguration1](https://github.com/s6501012610033/ForSoftdev/assets/142330962/97ed87e4-9cb9-4689-9114-268976a98794)
-
-2. พิมพ์ cmd ตรง path ของโฟลเดอร์ที่สร้าง
-![ReactConfiguration2](https://github.com/s6501012610033/ForSoftdev/assets/142330962/e4ea65ff-2ced-4434-9ef6-84674b13771b)
-
-3. จะปรากฎหน้าต่างดังภาพ
-![ReactConfiguration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/b51e1a08-30d3-4d7b-b57e-64a3e9840362)
-
-4. พิมพ์ "npx create-react-app (ชื่องานที่ต้องการ)" เพื่อสร้างไฟล์ React ใหม่ (ในกรณีที่มีข้อความ "Need to install the following packages" ขึ้นมาให้พิมพ์ y)
-![ReactConfiguration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3683eca1-a3cc-4adc-8165-9ee01954a3c4)
-
-5. เมื่อเสร็จสิ้นจะมีโฟลเดอร์ใหม่ปรากฎขึ้นมาดังภาพ
-![ReactConfiguration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/752de0b9-642a-416b-bc85-93e7f0f6376c)
-
-6. เปิด VsCode แล้วเปิดโฟลเดอร์ที่สร้างขึ้นด้วยการกด file >> open folder >> (โฟลเดอร์ที่สร้าง)
-![ReactConfiguration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7a66d873-454e-444f-bffb-0575756b6ef3)
-
-7. กด terminal >> new terminal
-![ReactConfiguration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/61b25302-3b6e-413e-b7dd-c2ef3b149e11)
-
-8. พิมพ์ cd (ชื่อไฟล์ที่สร้าง) และ npm start ดังรูป
-![ReactConfiguration8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/39c18267-a694-4a3d-9639-3676d1911200)
-
-9. จะปรากฎหน้าต่างดังรูป
-![ReactConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c35a41db-7d90-4bbf-bd0f-5b0cb7063aa1)
-
-10. เมื่อเสร็จสิ้นจะขึ้นคำว่า Successfully
-![ReactConfiguration10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/75947764-1d5e-4c73-8711-cc651627e3fe)
 
 # Software Tools and Library
 ### Node Js
@@ -196,6 +167,36 @@
 
 9. กด Finish เพื่อเสร็จสิ้น
 ![NodeJsConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5c4ce289-5a7c-47bf-b8da-95d5175617c4)
+
+10. สร้างโฟลเดอร์ใหม่ด้วยการคลิกขวาที่ File Explorer ในโลเคชั่นที่ต้องการแล้วกด New >> Folder
+![NodeJsfiguration10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/97ed87e4-9cb9-4689-9114-268976a98794)
+
+11. พิมพ์ cmd ตรง path ของโฟลเดอร์ที่สร้าง
+![ReactConfiguration11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/e4ea65ff-2ced-4434-9ef6-84674b13771b)
+
+12. จะปรากฎหน้าต่างดังภาพ
+![ReactConfiguration12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/b51e1a08-30d3-4d7b-b57e-64a3e9840362)
+
+13. พิมพ์ "npx create-react-app (ชื่องานที่ต้องการ)" เพื่อสร้างไฟล์ React ใหม่ (ในกรณีที่มีข้อความ "Need to install the following packages" ขึ้นมาให้พิมพ์ y)
+![ReactConfiguration13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3683eca1-a3cc-4adc-8165-9ee01954a3c4)
+
+14. เมื่อเสร็จสิ้นจะมีโฟลเดอร์ใหม่ปรากฎขึ้นมาดังภาพ
+![ReactConfiguration14](https://github.com/s6501012610033/ForSoftdev/assets/142330962/752de0b9-642a-416b-bc85-93e7f0f6376c)
+
+15. เปิด VsCode แล้วเปิดโฟลเดอร์ที่สร้างขึ้นด้วยการกด file >> open folder >> (โฟลเดอร์ที่สร้าง)
+![ReactConfiguration15](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7a66d873-454e-444f-bffb-0575756b6ef3)
+
+16. กด terminal >> new terminal
+![ReactConfiguration16](https://github.com/s6501012610033/ForSoftdev/assets/142330962/61b25302-3b6e-413e-b7dd-c2ef3b149e11)
+
+17. พิมพ์ cd (ชื่อไฟล์ที่สร้าง) และ npm start ดังรูป
+![ReactConfiguration17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/39c18267-a694-4a3d-9639-3676d1911200)
+
+18. จะปรากฎหน้าต่างดังรูป
+![ReactConfiguration18](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c35a41db-7d90-4bbf-bd0f-5b0cb7063aa1)
+
+19. เมื่อเสร็จสิ้นจะขึ้นคำว่า Successfully
+![ReactConfiguration19](https://github.com/s6501012610033/ForSoftdev/assets/142330962/75947764-1d5e-4c73-8711-cc651627e3fe)
 
 ### Android Studio
 ### วิธีการสมัคร (Registration)
