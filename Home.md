@@ -229,3 +229,25 @@
 
 9. กด Finish เพื่อเสร็จสิ้นการดาวน์โหลด
 ![AndroidStudioConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3fcbb59c-6470-4de6-8128-6852c1feb92b)
+
+10. เมื่อปรากฎหน้าต่างดังรูป ให้กด Next
+![AndroidStudioConfiguration10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/b36335a1-6da9-421d-917c-616450c57342)
+
+11. เลือก Set up ที่ต้องการแล้วกด Next
+![AndroidStudioConfiguration11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/03fe6415-0d46-44ef-bced-c3caad60f079)
+
+12. กด Next
+![AndroidStudioConfiguration12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7a92cd93-3a09-44e3-ba50-7e9c38c12c35)
+
+13. กด Next
+![AndroidStudioConfiguration13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/da45b6c2-0b9c-47e5-9482-700a1e403a22)
+
+14. เลือก Accept แล้วกด Finish
+![AndroidStudioConfiguration14](https://github.com/s6501012610033/ForSoftdev/assets/142330962/ce594aed-6d4f-4215-b46a-6d1e23ba39d8)
+
+15. กด Finish
+![AndroidStudioConfiguration15](https://github.com/s6501012610033/ForSoftdev/assets/142330962/eae99c93-c3a7-46bf-a3a3-1b20b99e8844)
+
+
+
+
