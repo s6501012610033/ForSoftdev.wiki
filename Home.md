@@ -134,6 +134,8 @@
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+1. พิมพ์ npm install -g create-react-native-app เพื่อ Install Package ที่จำเป็นในการเขียนโค้ด React
+![ReactConfiguration12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/625dbdc2-f6e6-48c1-8efa-8b06ed87ac4e)
 
 # Software Tools and Library
 ### Node Js
