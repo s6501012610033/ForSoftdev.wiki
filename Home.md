@@ -134,6 +134,11 @@
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+1. ใช้คำสั่ง npm install -g npm เพื่อลง npm เวอร์ชั่นล่าสุด และ npm install -g react-native-cli เพื่อลง React Native ตามรูป
+![ReactConfiguration11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/72c8f44b-613a-4fcd-94b5-db509b850a10)
+
+2. เมื่อเสร็จสิ้นจะสามารถตรวจสอบเวอร์ชั่นของ React Native ได้ด้วยคำสั่ง react-native -v ดังรูป
+![ReactConfiguration12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/d1754045-3aae-45d6-ba20-90adccbd80dc)
 
 # Software Tools and Library
 ### Node Js
