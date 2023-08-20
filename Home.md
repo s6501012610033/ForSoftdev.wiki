@@ -134,67 +134,40 @@
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+1. ดาวน์โหลด Node Js จากเว็บไซต์ [Node.Js](https://nodejs.org/en)
+![ReactConfiguration1](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fa0b3f74-1758-4564-baa3-04792d6cc9c8)
 
-1. เข้าไปที่เว็บไซต์ https://nodejs.org/en/download/current กด download version ที่ต้องการ
-![ReactRegistration1](https://github.com/s6501012610033/softdev/assets/142325369/11d05880-a1ef-44a9-bb5f-64fff6041bdf)
+2. เปิดไฟล์ที่ดาวน์โหลดเรียบร้อยแล้ว
+![ReactConfiguration2](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7ef0f1b5-9af9-4921-8a06-ac8875ad7d79)
 
-2. เมื่อ download เรียบร้อย ให้กดเปิดขึ้นมา
-![ReactRegistration2](https://github.com/s6501012610033/softdev/assets/142325369/28657969-65d8-41e4-94cb-a59d7f4c1490)
+3. กด Next
+![ReactConfiguration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c6a2711e-6e34-4ebb-8124-9bcb7ac3a3f3)
 
-3. กด next, accept terms in the License Agreement จะแสดงหน้าต่างที่บอกตำแหน่งไฟล์
-![ReactRegistration31](https://github.com/s6501012610033/softdev/assets/142325369/fae139dc-e9ed-41e9-ae24-f01930ef7fab)
-![ReactRegistration32](https://github.com/s6501012610033/softdev/assets/142325369/4d529543-bee3-42d7-ab3a-8eda9277d0e0)
+4. เลือก I accept the terms in the License Agreement แล้วกด Next
+![ReactConfiguration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0024cd09-9556-443d-8e95-35f179f0cf6e)
 
-4. กด next ไปเรื่อยๆ จนหน้าสุดท้ายให้กด install
-![ReactRegistration4](https://github.com/s6501012610033/softdev/assets/142325369/457acdc2-d9ea-4dec-bbb9-dd1338dd88c0)
+5. เลือกโลเคชั่นที่ต้องการดาวน์โหลดแล้วกด Next
+![ReactConfiguration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5605429b-185a-4702-b217-ccebdf65521f)
 
-5. เมื่อ install เสร็จสิ้น กด finish
-![ReactRegistration5](https://github.com/s6501012610033/softdev/assets/142325369/ddff2cc2-5823-4f7b-bb6d-890b45ca4515)
+6. กด Next
+![ReactConfiguration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3f5b7dd1-71e5-4e7d-91b9-e8c460b0b421)
 
-6. สร้างโฟลเดอร์ใหม่ขึ้นมา (คลิกขวาในที่โล่ง>new>folder>ตั้งชื่อให้เรียบร้อย)
-![ReactRegistration6](https://github.com/s6501012610033/softdev/assets/142325369/6cd22f4e-f0a4-4572-8160-d47121556dca)
+7. กด Next
+![ReactConfiguration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/26bb4b31-03f6-4906-bdbb-cbf8308ebc26)
 
-7. เข้าไปในโฟลเดอร์ที่สร้างแล้วกดตรงชื่อโฟลเดอร์แล้วพิมพ์ cmd จะขึ้นเป็นหน้าดังกล่าว
-![ReactRegistration71](https://github.com/s6501012610033/softdev/assets/142325369/e30abae2-be12-4bab-bba2-cfeea5c4f448)
+8. กด Install เพื่อดาวน์โหลดลงเครื่อง
+![ReactConfiguration8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/36f96f0c-c6cc-48fd-98f2-65d9c0a16571)
 
-![ReactRegistration72](https://github.com/s6501012610033/softdev/assets/142325369/29659f5f-9eb7-4d80-9a6d-01eb43c23838)
+9. กด Finish เพื่อเสร็จสิ้น
+![ReactConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5c4ce289-5a7c-47bf-b8da-95d5175617c4)
 
-![ReactRegistration73](https://github.com/s6501012610033/softdev/assets/142325369/2dcec9fd-5305-446d-935e-0e816a595826)
+10. ไปที่เว็บไซต์ของ Android Studio [Android Studio](https://developer.android.com/studio) แล้วกด Download Android Studio Giraffe เพื่อดาวน์โหลด Android Studio
+![ReactConfiguration10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/a042d43b-2fd9-4406-af06-86d1f94df7af)
 
-8. พิมพ์ "npx create-react-app project-name" แล้วกด enter (project-name คือชื่องาน ในที่นี้ใช้ชื่อ project-app)
-![ReactRegistration8](https://github.com/s6501012610033/softdev/assets/142325369/48992af0-d6e8-4031-abcc-8d4ea598a611)
+11. เลือก I have read and agree with the above terms and conditions แล้วกดปุ่มดาวน์โหลด
+![ReactConfiguration11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0393507a-78c6-437a-a108-f955c67232d6)
 
-9. เมื่อขึ้นข้อความนี้ พิมพ์ y แล้วกด enter
-![ReactRegistration91](https://github.com/s6501012610033/softdev/assets/142325369/b1d4d676-708b-4306-9312-47275ead0a40)
-![ReactRegistration92](https://github.com/s6501012610033/softdev/assets/142325369/95a67153-ed39-429b-80e9-95577a1d22c3)
-
-10. เมื่อเสร็จแล้วจะมีข้อความขึ้นตามรูป
-![ReactRegistration10](https://github.com/s6501012610033/softdev/assets/142325369/60a7e1ee-d484-4553-81ea-867f18bfe9cb)
-
-11. ออกจาก cmd กลับมาที่โฟลเดอร์ที่สร้าง จะเจอโฟลเดอร์ใหม่เป็นชื่อเดียวกันกับ project-name ในข้อ 8
-![ReactRegistration11](https://github.com/s6501012610033/softdev/assets/142325369/7cbb10d8-3f6d-4711-91ca-1413ec87bbf8)
-
-12. ออกจาก file เปิด Visual Studio Code
-
-13. เปิด folder react-project (file>open folder>react-project)
-![ReactRegistration131](https://github.com/s6501012610033/softdev/assets/142325369/bf470010-a85a-4d41-a1c0-519724d50baa)
-![ReactRegistration132](https://github.com/s6501012610033/softdev/assets/142325369/9d3bef50-77a4-4eb6-81ab-7df17f0203fc)
-
-14. กด ...>terminal>new terminal จะเป็นดังรูป
-![ReactRegistration141](https://github.com/s6501012610033/softdev/assets/142325369/53bfceb7-7c37-4d61-9b9a-0497d87695f4)
-![ReactRegistration142](https://github.com/s6501012610033/softdev/assets/142325369/1b3c162e-b1e6-4904-ba06-4a13b7681ad2)
-
-15. พิมพ์ "cd project-name" (project-name ที่ตั้งในข้อ 8) กด enter
-![ReactRegistration15](https://github.com/s6501012610033/softdev/assets/142325369/917db2b2-e195-45e6-9434-64ec47ef5a1a)
-
-16. พิมพ์ "npm start" แล้วกด enter
-![ReactRegistration16](https://github.com/s6501012610033/softdev/assets/142325369/0b9eb1e5-bdce-4137-b652-af0a2b99e318)
-
-17. จะขึ้นหน้าจอเป็นบราวเซอร์ดังรูป
-![ReactRegistration17](https://github.com/s6501012610033/softdev/assets/142325369/a8bec030-4f74-4168-98d7-8ec719dcc78d)
-
-18. เมื่อกลับมาที่ VS code จะเห็นคำว่า successfully เป็นอันเสร็จสิ้น
-![ReactRegistration18](https://github.com/s6501012610033/softdev/assets/142325369/1799097b-95d0-4fcc-9699-5e9c5a8ed402)
+12. 
 
 # Software Tools and Library
 ### Python
