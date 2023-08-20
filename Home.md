@@ -2,7 +2,7 @@
 * [ Source Code depository หรือ Source Code Control - Github](https://github.com/s6501012610033/softdev/wiki#source-code-depository-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-source-code-code-control)
 * [Cloud for App Deployment - One drive](https://github.com/s6501012610033/softdev/wiki#cloud-for-app-deployment)
 * [Development Framework - Visual Studio Code,React](https://github.com/s6501012610033/softdev/wiki#development-framework)
-* [Software Tools and Library - Node Js](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
+* [Software Tools and Library - Node Js,Android Studio](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
 ***
 
 # Source Code depository หรือ Source Code Code Control
