@@ -248,6 +248,8 @@
 15. กด Finish
 ![AndroidStudioConfiguration15](https://github.com/s6501012610033/ForSoftdev/assets/142330962/eae99c93-c3a7-46bf-a3a3-1b20b99e8844)
 
+16. เมื่อเสร็จสิ้นจะปรากฎหน้าต่างดังรูป
+![AndroidStudioConfiguration16](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0d1aa710-8a9c-4f8a-8d4f-d45e2dcfb5aa)
 
 
 
