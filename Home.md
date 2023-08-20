@@ -2,7 +2,7 @@
 * [ Source Code depository หรือ Source Code Control - Github](https://github.com/s6501012610033/softdev/wiki#source-code-depository-%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD-source-code-code-control)
 * [Cloud for App Deployment - One drive](https://github.com/s6501012610033/softdev/wiki#cloud-for-app-deployment)
 * [Development Framework - Visual Studio Code,React](https://github.com/s6501012610033/softdev/wiki#development-framework)
-* [Software Tools and Library - Python](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
+* [Software Tools and Library - Node Js](https://github.com/s6501012610033/softdev/wiki#software-tools-and-library)
 ***
 
 # Source Code depository หรือ Source Code Code Control
@@ -134,58 +134,68 @@
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
-1. ดาวน์โหลด Node Js จากเว็บไซต์ [Node.Js](https://nodejs.org/en)
-![ReactConfiguration1](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fa0b3f74-1758-4564-baa3-04792d6cc9c8)
-
-2. เปิดไฟล์ที่ดาวน์โหลดเรียบร้อยแล้ว
-![ReactConfiguration2](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7ef0f1b5-9af9-4921-8a06-ac8875ad7d79)
-
-3. กด Next
-![ReactConfiguration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c6a2711e-6e34-4ebb-8124-9bcb7ac3a3f3)
-
-4. เลือก I accept the terms in the License Agreement แล้วกด Next
-![ReactConfiguration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0024cd09-9556-443d-8e95-35f179f0cf6e)
-
-5. เลือกโลเคชั่นที่ต้องการดาวน์โหลดแล้วกด Next
-![ReactConfiguration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5605429b-185a-4702-b217-ccebdf65521f)
-
-6. กด Next
-![ReactConfiguration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3f5b7dd1-71e5-4e7d-91b9-e8c460b0b421)
-
-7. กด Next
-![ReactConfiguration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/26bb4b31-03f6-4906-bdbb-cbf8308ebc26)
-
-8. กด Install เพื่อดาวน์โหลดลงเครื่อง
-![ReactConfiguration8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/36f96f0c-c6cc-48fd-98f2-65d9c0a16571)
-
-9. กด Finish เพื่อเสร็จสิ้น
-![ReactConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5c4ce289-5a7c-47bf-b8da-95d5175617c4)
-
-10. ไปที่เว็บไซต์ของ Android Studio [Android Studio](https://developer.android.com/studio) แล้วกด Download Android Studio Giraffe เพื่อดาวน์โหลด Android Studio
-![ReactConfiguration10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/a042d43b-2fd9-4406-af06-86d1f94df7af)
-
-11. เลือก I have read and agree with the above terms and conditions แล้วกดปุ่มดาวน์โหลด
-![ReactConfiguration11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0393507a-78c6-437a-a108-f955c67232d6)
-
-12. 
 
 # Software Tools and Library
-### Python
-### วิธีการสมัคร (Registration) 
+### Node Js
+### วิธีการสมัคร (Registration)
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
-1. สำหรับ Windows ไปที่เว็บไซต์ [https://www.python.org/downloads/](python.org) แล้วกด Download Python เวอร์ชั่นล่าสุด
-![PythonConfiguration1](https://github.com/s6501012610033/softdev/assets/142330962/285da686-509c-4fae-a48e-62f4cba887de)
+1. ดาวน์โหลด Node Js จากเว็บไซต์ [Node.Js](https://nodejs.org/en)
+![NodeJsConfiguration1](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fa0b3f74-1758-4564-baa3-04792d6cc9c8)
 
-2. กดที่ไฟล์ที่ดาวน์โหลดเสร็จแล้ว
-![PythonConfiguration2](https://github.com/s6501012610033/softdev/assets/142330962/3f2297ab-e90e-40c2-984a-accbc0f47b21)
+2. เปิดไฟล์ที่ดาวน์โหลดเรียบร้อยแล้ว
+![NodeJsConfiguration2](https://github.com/s6501012610033/ForSoftdev/assets/142330962/7ef0f1b5-9af9-4921-8a06-ac8875ad7d79)
 
-3. เลือก location ที่ต้องการ
-![PythonConfiguration3](https://github.com/s6501012610033/softdev/assets/142330962/9b02807b-71cc-4286-89f5-18faa9408396)
+3. กด Next
+![NodeJsConfiguration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c6a2711e-6e34-4ebb-8124-9bcb7ac3a3f3)
 
-4. เมื่อดาวน์โหลดเสร็จสิ้นจะขึ้นหน้าต่างดังภาพ
-![PythonConfiguration4](https://github.com/s6501012610033/softdev/assets/142330962/67ce7b96-2eaa-4b99-a898-b5a4f4254652) 
+4. เลือก I accept the terms in the License Agreement แล้วกด Next
+![NodeJsConfiguration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0024cd09-9556-443d-8e95-35f179f0cf6e)
 
-5. สามารถใช้ Python ใน Visual Studio Code ได้แล้วดังภาพ
-![PythonConfiguration5](https://github.com/s6501012610033/softdev/assets/142330962/bb09bdfb-ebc1-4e11-9c48-bde54d3379eb)
+5. เลือกโลเคชั่นที่ต้องการดาวน์โหลดแล้วกด Next
+![NodeJsConfiguration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5605429b-185a-4702-b217-ccebdf65521f)
+
+6. กด Next
+![NodeJsConfiguration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3f5b7dd1-71e5-4e7d-91b9-e8c460b0b421)
+
+7. กด Next
+![NodeJsConfiguration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/26bb4b31-03f6-4906-bdbb-cbf8308ebc26)
+
+8. กด Install เพื่อดาวน์โหลดลงเครื่อง
+![NodeJsConfiguration8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/36f96f0c-c6cc-48fd-98f2-65d9c0a16571)
+
+9. กด Finish เพื่อเสร็จสิ้น
+![NodeJsConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5c4ce289-5a7c-47bf-b8da-95d5175617c4)
+
+### Android Studio
+### วิธีการสมัคร (Registration)
+* ไม่ต้องสมัครเพื่อใช้งาน
+
+### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
+1. ไปที่เว็บไซต์ของ [Android Studio](https://developer.android.com/studio) แล้วกด Download Android Studio Giraffe เพื่อดาวน์โหลด Android Studio
+![AndroidStudioConfiguration10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/a042d43b-2fd9-4406-af06-86d1f94df7af)
+
+2. เลือก I have read and agree with the above terms and conditions แล้วกดปุ่มดาวน์โหลด
+![AndroidStudioConfiguration11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/0393507a-78c6-437a-a108-f955c67232d6)
+
+3. เปิดไฟล์ที่ดาวน์โหลดเรียบร้อยแล้ว
+![AndroidStudioConfiguration3](https://github.com/s6501012610033/ForSoftdev/assets/142330962/d630f604-8888-4e47-abe8-5dc799511b5b)
+
+4.กด Next
+![AndroidStudioConfiguration4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/e3a73340-6ea8-4741-8d86-49b00654ec1b)
+
+5. กด Next
+![AndroidStudioConfiguration5](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4dcebb02-e54b-4c19-85d5-d4bb567ca100)
+
+6. เลือกโลเคชั่นที่ต้องการดาวน์โหลด แล้วกด Next
+![AndroidStudioConfiguration6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/59588416-16a8-4d5f-b4d5-8150782de27a)
+
+7. กด Install
+![AndroidStudioConfiguration7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/d0a594ce-91b0-44be-8d2b-af4fc2a32ada)
+
+8. กด Next เมื่อดาวน์โหลดเสร็จสิ้น
+![AndroidStudioConfiguration8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/5bf80655-c7c6-4db8-a777-ea972af2b3e8)
+
+9. กด Finish เพื่อเสร็จสิ้นการดาวน์โหลด
+![AndroidStudioConfiguration9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3fcbb59c-6470-4de6-8128-6852c1feb92b)
