@@ -129,13 +129,150 @@
 7. เมื่อติดตั้งเรียบร้อยจะปรากฎหน้าต่างดังรูป
 ![VScodeConfiguration7](https://github.com/s6501012610033/softdev/assets/142330962/c31a0e4d-0861-475a-8b1d-12b9630cb5f3)
 
-### React
+### React Native
 ### วิธีการสมัคร (Registration)
 * ไม่ต้องสมัครเพื่อใช้งาน
 
 ### การติดตั้งหรือการตั้งค่า (Configuration) สำหรับการใช้งานของเครื่องมือต่าง ๆ 
-1. พิมพ์ npm install -g create-react-native-app เพื่อ Install Package ที่จำเป็นในการเขียนโค้ด React
-![ReactConfiguration12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/625dbdc2-f6e6-48c1-8efa-8b06ed87ac4e)
+1. เข้าไปที่เว็บไซต์ https://reactnative.dev/docs/environment-setup?guide=native จะมีวิธีทำโดยละเอียด
+![IMG_2303](https://github.com/s6501012610033/softdev/assets/142325369/7c9e6ff0-60b6-4d5e-86ac-e23bb7fc4f12)
+![IMG_2304](https://github.com/s6501012610033/softdev/assets/142325369/8465b3da-3ee6-4ede-8995-daa2242187d8)
+
+2. เข้าไปที่เว็บไซต์ https://chocolatey.org/install
+![IMG_2305](https://github.com/s6501012610033/softdev/assets/142325369/ce0c8f27-8023-4118-839d-ab1881e68876)
+
+3. search > Windows PowerShell > run as administrator
+![IMG_2306](https://github.com/s6501012610033/softdev/assets/142325369/a3e7e50b-f35a-477e-906c-79a917cc49ba)
+
+4. พิมพ์ "Get-ExecutionPolicy" แล้ว enter ถ้าขึ้น Restricted ให้พิมพ์ "Set-ExecutionPolicy AllSigned" หรือ "Set-ExecutionPolicy Bypass -Scope Process" ถ้าได้จะขึ้น AllSigned
+![IMG_2308](https://github.com/s6501012610033/softdev/assets/142325369/35d29753-48c6-46d8-8750-92c841694e3e)
+
+5. พิมพ์ "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))" แล้ว enter
+
+6. พิมพ์ "choco install -y nodejs-lts microsoft-openjdk11" แล้ว enter
+![IMG_2310](https://github.com/s6501012610033/softdev/assets/142325369/40d05bdb-9dc0-4fe2-9bca-46ddbdfa5ab5)
+
+7. เข้าไปที่เว็บไซต์ https://developer.android.com/studio กด download
+![image](https://github.com/s6501012610033/softdev/assets/142325369/b83f97ca-af4c-41a1-b837-9894215d0d2b)
+
+8. ติ้กช่อง I have read and agree with the above terms and conditions
+![IMG_2312](https://github.com/s6501012610033/softdev/assets/142325369/2ba75868-59d4-4db4-9952-3515d50dc3bb)
+
+9. เมื่อโหลดเรียบร้อย ให้เปิด file แล้วกดเข้าแอพที่เพิ่งโหลด จะเห็นหน้าดังกล่าว
+![IMG_2313](https://github.com/s6501012610033/softdev/assets/142325369/05f5d4a4-3686-4ba3-a0a4-bdb3713ad96b)
+
+10. กด next ไปเรื่อยๆ จน install เสร็จให้กด finish
+![IMG_2314](https://github.com/s6501012610033/softdev/assets/142325369/a39c4414-b6fe-4b19-a261-343144e4635f)
+![IMG_2315](https://github.com/s6501012610033/softdev/assets/142325369/c1ab3d6b-c8bd-4b44-b866-f6391f753bff)
+![IMG_2317](https://github.com/s6501012610033/softdev/assets/142325369/2b23db08-6a2c-40e2-8a5a-e0699ddf1286)
+![IMG_2318](https://github.com/s6501012610033/softdev/assets/142325369/b1dee9c3-fe60-4756-9826-a82005d49916)
+
+11. เมื่อกด finish จะเด้งมาหน้า Android Studio Setup Wizard
+![IMG_2319](https://github.com/s6501012610033/softdev/assets/142325369/d4157f14-e005-4b67-b237-07abd84fede7)
+
+12. กด next ไปเรื่อยๆ เลือก theme และกด accept license ให้ครบ แล้วกด finish
+![IMG_2320](https://github.com/s6501012610033/softdev/assets/142325369/712f38b8-a50f-4694-80ee-4c6f2e33545b)
+![IMG_2321](https://github.com/s6501012610033/softdev/assets/142325369/5a69c5c9-3ebc-4ab4-b3f5-7dfb8fe834b9)
+![IMG_2322](https://github.com/s6501012610033/softdev/assets/142325369/acc735d1-23f3-4bd2-988e-3bd27acdf865)
+![IMG_2323](https://github.com/s6501012610033/softdev/assets/142325369/24cddc48-f72a-440d-8335-9937813d222f)
+
+13. เมื่อเสร็จแล้วจะขึ้นหน้านี้ ให้กดปิดหน้านี้
+![IMG_2324](https://github.com/s6501012610033/softdev/assets/142325369/2a067716-5c98-458f-87d0-b9bbdee507d6)
+
+14. search > Android Studio > Run as administrator
+![IMG_2325](https://github.com/s6501012610033/softdev/assets/142325369/6a103817-4871-437e-abc5-70b93cb851c9)
+
+15. จะขึ้นหน้าคล้ายๆในข้อ 13 แต่จะมีคำว่า (Administrator)
+![IMG_2326](https://github.com/s6501012610033/softdev/assets/142325369/009d045b-b288-4acb-af63-4ec1ebc49298)
+
+16. กด more actions > SDK manager
+![IMG_2327](https://github.com/s6501012610033/softdev/assets/142325369/0ae5f3af-66df-48f9-bdee-971c828c1478)
+![IMG_2328](https://github.com/s6501012610033/softdev/assets/142325369/39df2206-2897-4ddf-b047-46e4c6f33c90)
+
+17. กด show package details
+![IMG_2329](https://github.com/s6501012610033/softdev/assets/142325369/564be45e-611f-4118-8a89-40d11000d4a2)
+
+18. เลื่อนไปที่หัวข้อ Android 13.0 ("Tiramisu") แล้วกดติ๊กที่ช่องตามรูป แล้วกด OK
+![IMG_2330](https://github.com/s6501012610033/softdev/assets/142325369/043b3577-b9d9-4112-b201-06b5cd23efcb)
+
+19. เมื่อกด OK จะมีหน้าต่างขึ้นมาตามรูป ให้ตรวจสอบความถูกต้อง แล้วกด OK
+![IMG_2331](https://github.com/s6501012610033/softdev/assets/142325369/9f02e857-b44d-415b-ac49-8d9c087abf2d)
+
+20. รอ download แล้วกด finish
+![IMG_2332](https://github.com/s6501012610033/softdev/assets/142325369/19f31fd8-0e47-4aa1-a1ba-9063a94e64fa)
+
+21. ออกมาหน้า search > edit the system environment variables > open
+![IMG_2333](https://github.com/s6501012610033/softdev/assets/142325369/a8ea2de1-564c-4890-8e55-e961858e28bd)
+
+22. จะขึ้นหน้า system properties
+![IMG_2334](https://github.com/s6501012610033/softdev/assets/142325369/edc5ed32-2c17-4f84-8617-13c06c5dd650)
+
+23. กด environment variables จะขึ้นหน้าต่างดังรูป
+![IMG_2335](https://github.com/s6501012610033/softdev/assets/142325369/ddfc7b04-19df-4812-baa6-4f4e0a8c7857)
+
+24. ในหัวข้อ user variables for ... > edit
+![IMG_2335](https://github.com/s6501012610033/softdev/assets/142325369/c0182d9a-80c1-442a-871a-86d8e6e49b7c)
+
+25. ใส่ variable name : "ANDROID_HOME", variable value : "%LOCALAPPDATA%\Android\Sdk" แล้วกด OK
+![IMG_2336](https://github.com/s6501012610033/softdev/assets/142325369/e3e48645-2f40-485e-a9ab-bbb26f989a29)
+
+26. ในหัวข้อเดิม (user variables for ...) เลือก path > edit
+![IMG_2338](https://github.com/s6501012610033/softdev/assets/142325369/8a083792-1464-46c3-bc04-f25508bb560e)
+
+27. จะขึ้นหน้านี้ ให้กด new และพิมพ์ "%LOCALAPPDATA%\Android\Sdk\platform-tools" แล้วกด OK ทุกหน้า
+![IMG_2339](https://github.com/s6501012610033/softdev/assets/142325369/471bc229-4d8b-41c3-9313-919c2be41c24)
+![IMG_2340](https://github.com/s6501012610033/softdev/assets/142325369/f1ef4a58-7e84-460b-b588-a7d235ceb9a8)
+![IMG_2341](https://github.com/s6501012610033/softdev/assets/142325369/e86d4676-5534-45ec-91fc-48b298a8ce58)
+
+28. ออกมาหน้า search > cmd > open
+
+29. พิมพ์ "npm uninstall -g react-native-cli @react-native-community/cli" กด enter
+![IMG_2342](https://github.com/s6501012610033/softdev/assets/142325369/04123b27-2aee-46d1-b1d7-e70d2ee5dcda)
+
+30. พิมพ์ "npx react-native@latest init TestProject" กด enter (ครง TestProject คือชื่อที่อยากตั้ง)
+![IMG_2343](https://github.com/s6501012610033/softdev/assets/142325369/03ec6d4e-e14b-4977-960c-152ccb184e8e)
+
+31. จะขึ้นตามรูป ให้พิมพ์ "Y" แล้ว enter
+![IMG_2344](https://github.com/s6501012610033/softdev/assets/142325369/b589cb6c-cc45-4f0a-83e3-d7766948cfad)
+
+32. เมื่อโหลดเรียบร้อยจะขึ้นตามรูป
+![IMG_2345](https://github.com/s6501012610033/softdev/assets/142325369/06444b94-84a0-4f04-b3d5-8e2fead0172b)
+
+33. กลับมาที่หน้า Android studio (Administrator) > more actions > virtual device manager
+![IMG_2346](https://github.com/s6501012610033/softdev/assets/142325369/0bea0168-ede7-4621-b932-795d37043c4c)
+
+34. กด create device
+![IMG_2347](https://github.com/s6501012610033/softdev/assets/142325369/73f18eab-d29a-4294-8083-982cd737430b)
+
+35. เลือกรุ่นที่ต้องการ แล้วกด next
+![IMG_2348](https://github.com/s6501012610033/softdev/assets/142325369/82d1a908-ef52-4392-87f8-847f102e7256)
+
+36. เลือก Tiramisu (API level 33) แล้วกด next
+![IMG_2349](https://github.com/s6501012610033/softdev/assets/142325369/ea4e2b86-5510-4c18-9665-dab58c1b478c)
+
+37. กด finish
+![IMG_2350](https://github.com/s6501012610033/softdev/assets/142325369/f6bc9b6e-9e20-4475-a205-429703bcca29)
+
+38. ออกจาก android studio มาเข้า VS code
+
+39. open folder ที่สร้างไว้ในข้อ 30
+![IMG_2351](https://github.com/s6501012610033/softdev/assets/142325369/e9d1328c-54cd-4ae4-80ea-6f393388b52b)
+![IMG_2352](https://github.com/s6501012610033/softdev/assets/142325369/f7c93aeb-b3ed-49cd-9020-c328aee76873)
+
+40. กด ... > terminal > new terminal
+![IMG_2353](https://github.com/s6501012610033/softdev/assets/142325369/b7c45bff-e47e-4dac-a0cb-05a5d7dfed13)
+
+41. พิมพ์ "npm start" ใน terminal แล้วกด enter
+![IMG_2354](https://github.com/s6501012610033/softdev/assets/142325369/0d3c6112-5d5d-4bcd-a155-6f765760e454)
+
+42. กด split terminal
+![IMG_2355](https://github.com/s6501012610033/softdev/assets/142325369/ac5b8372-5bb1-4278-93a1-3cfd9861063c)
+
+43. พิมพ์ "npm run android" แล้วกด enter ใน terminal ที่ split ออกมา
+![image](https://github.com/s6501012610033/softdev/assets/142325369/8d299f0e-1c39-489e-a5ce-1f0056eaaca4)
+
+44. เมื่อรันเสร็จจะขึ้นดังรูป
+![image](https://github.com/s6501012610033/softdev/assets/142325369/b257940e-dcf0-485b-b9d0-ef3c38197a9d)
 
 # Software Tools and Library
 ### Node Js
