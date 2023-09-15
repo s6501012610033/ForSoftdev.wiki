@@ -101,4 +101,10 @@
 3. เมื่อเสร็จสิ้นก็จะปรากฏ Schemas ใหม่ขึ้นมาดังรูป
 ![sql103](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c3421fee-a086-4741-bc29-70374fb84c25)
 
-4. 
+4. คลิกขวาที่ Table ใน Schemas ที่ต้องการ แล้วกด Create Table เพื่อสร้างตารางใหม่
+![sql104](https://github.com/s6501012610033/ForSoftdev/assets/142330962/42ddffa8-843f-4fca-b82a-0c8b7082f31d)
+
+5. พิมพ์ชื่อตารางที่ต้องการ แล้วสร้างคอลลัมน์ที่ต้องการ โดยมีหนึ่งคอลลัมน์ที่เป็น Primary Key และกด Apply
+![sql105](https://github.com/s6501012610033/ForSoftdev/assets/142330962/366a0de8-9996-42e8-a1fa-0a47ae838ab9)
+
+6. 
