@@ -19,4 +19,16 @@
 ![sql6](https://github.com/s6501012610033/ForSoftdev/assets/142330962/b34dfdd7-e2ed-4806-9c7f-a1cfc19de70d)
 
 7. กด Next
+![sql7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c4c91ecd-21e3-4dc9-bfc8-c50d4a258161)
+
+8. เลือก I accept the terms in the License Agreement แล้วกด Next
+![sql8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4abef457-4361-4b4d-8094-22b03a305019)
+
+9. เลือก Setup Type ที่ต้องการ โดยในที่นี้จะเลือก Typical
+![sql9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/f1643bcc-6731-426b-a5ef-719543ecf590)
+
+10. กด Install
+![sql10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/be19c119-a641-4c8d-a929-5cb3024bea49)
+
+
 
