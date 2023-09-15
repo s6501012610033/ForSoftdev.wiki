@@ -24,11 +24,30 @@
 8. เลือก I accept the terms in the License Agreement แล้วกด Next
 ![sql8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4abef457-4361-4b4d-8094-22b03a305019)
 
-9. เลือก Setup Type ที่ต้องการ โดยในที่นี้จะเลือก Typical
+9. เลือก Setup Type ที่ต้องการ โดยในที่นี้จะเลือก Typical เพื่อดาวน์โหลดฟีเจอร์ที่แนะนำ
 ![sql9](https://github.com/s6501012610033/ForSoftdev/assets/142330962/f1643bcc-6731-426b-a5ef-719543ecf590)
 
 10. กด Install
 ![sql10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/be19c119-a641-4c8d-a929-5cb3024bea49)
 
+11. กด Finish
+![sql11](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4a380097-a069-48dc-b724-73009841cfc7)
 
+12. กด Next
+![sql12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/f79e2a5e-2753-4bd0-9aed-ef260127e834)
+
+13. กด Next
+![sql13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/03685f6e-c646-473b-9bde-1dfb5568025d)
+
+14. พิมพ์ Password ที่ต้องการสองครั้งเพื่อยืนยัน แล้วกด Next
+![sql14](https://github.com/s6501012610033/ForSoftdev/assets/142330962/2243832c-770b-4f57-865d-b29fb9814634)
+
+15. กด Next
+![sql15](https://github.com/s6501012610033/ForSoftdev/assets/142330962/1f8fbeef-9c61-4923-b3ca-f1e00146fa83)
+
+16. กด Next
+![sql16](https://github.com/s6501012610033/ForSoftdev/assets/142330962/181e3651-6a9a-4aee-a4a9-32ba242d73d3)
+
+17. กด Next
+![sql17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/bff84d13-f583-42fc-8d24-bb71f175f3c7)
 
