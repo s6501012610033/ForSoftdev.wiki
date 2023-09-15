@@ -51,3 +51,13 @@
 17. กด Next
 ![sql17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/bff84d13-f583-42fc-8d24-bb71f175f3c7)
 
+18. กด Execute
+![sql18](https://github.com/s6501012610033/ForSoftdev/assets/142330962/aee1a533-c1a5-4afd-b444-833c595a026a)
+
+19. กด Next
+![sql19](https://github.com/s6501012610033/ForSoftdev/assets/142330962/e7883bc8-2d3c-45de-a6a3-1b424de040d9)
+
+20. กด Finish
+![sql20](https://github.com/s6501012610033/ForSoftdev/assets/142330962/20c74192-9a46-4c1a-9e0f-02f5f2b8063e)
+
+
