@@ -69,4 +69,19 @@
 23. เลือก Login ถ้ามีบัญชีแล้ว หรือ Sign up เพื่อสมัครบัญชีใหม่ หรือ No thanks, just start my download. เพื่อข้ามขั้นตอนนี้
 ![sql23](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4935282e-2f30-4e35-a6f9-1d39cffd4750)
 
-24. 
+24. เปิดไฟล์ที่ดาวน์โหลดเสร็จแล้วเพื่อ Install MySQL Workbench
+![sql24](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3ef35e1c-7513-4276-a5f4-e07edf9e061b)
+
+25. กด Next
+![sql25](https://github.com/s6501012610033/ForSoftdev/assets/142330962/95ce023c-d4f0-4642-bbef-bfa0bc5a8c22)
+
+26. กด Next
+![sql26](https://github.com/s6501012610033/ForSoftdev/assets/142330962/e47c1c2d-0a14-4273-b3f5-03c0cdfd4a62)
+
+27. เลือก Setup Type ที่ต้องการ แล้วกด Next
+![sql27](https://github.com/s6501012610033/ForSoftdev/assets/142330962/6e0c6eab-0962-49d4-9d0e-fe9f2b6270fe)
+
+28. กด Install
+![sql28](https://github.com/s6501012610033/ForSoftdev/assets/142330962/ade373c7-e66d-4607-a61d-909a223aafd8)
+
+29. 
