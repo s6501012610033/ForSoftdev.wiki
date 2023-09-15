@@ -60,4 +60,13 @@
 20. กด Finish
 ![sql20](https://github.com/s6501012610033/ForSoftdev/assets/142330962/20c74192-9a46-4c1a-9e0f-02f5f2b8063e)
 
+21. กลับไปยังหน้า Download แล้วเลือก MySQL Workbench
+![sql21](https://github.com/s6501012610033/ForSoftdev/assets/142330962/523c24e4-ed09-4a65-a5fa-6aae26411d27)
 
+22. เลือก Operating System ของตัวเอง โดยในที่นี้จะเป็น Microsoft Windows แล้วเลือกดาวน์โหลดเป็น MSI Installer
+![sql22](https://github.com/s6501012610033/ForSoftdev/assets/142330962/f38f8fcc-8eb6-4123-bf49-372fba758099)
+
+23. เลือก Login ถ้ามีบัญชีแล้ว หรือ Sign up เพื่อสมัครบัญชีใหม่ หรือ No thanks, just start my download. เพื่อข้ามขั้นตอนนี้
+![sql23](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4935282e-2f30-4e35-a6f9-1d39cffd4750)
+
+24. 
