@@ -84,4 +84,8 @@
 28. กด Install
 ![sql28](https://github.com/s6501012610033/ForSoftdev/assets/142330962/ade373c7-e66d-4607-a61d-909a223aafd8)
 
-29. 
+29. กด Finish
+![sql29](https://github.com/s6501012610033/ForSoftdev/assets/142330962/55b04430-7c31-4084-859d-6bec8a5c7cf5)
+
+30. เมื่อเสร็จสิ้นจะปรากฏหน้าต่างดังกล่าว
+![sql30](https://github.com/s6501012610033/ForSoftdev/assets/142330962/df5b4557-49f1-48de-bfff-e80b93c07ff3)
