@@ -89,3 +89,16 @@
 
 30. เมื่อเสร็จสิ้นจะปรากฏหน้าต่างดังกล่าว
 ![sql30](https://github.com/s6501012610033/ForSoftdev/assets/142330962/df5b4557-49f1-48de-bfff-e80b93c07ff3)
+
+# การเขียน SQL
+
+1. สร้าง Schemas ใหม่ด้วยการไปยังหน้า Schemas >> คลิกขวาที่ช่องของ Schemas >> กด Create Schema
+![sql101](https://github.com/s6501012610033/ForSoftdev/assets/142330962/f6f38a7e-09e7-4f6a-8f83-aedaf0102348)
+
+2. พิมพ์ชื่อ Schemas ที่ต้องการ แล้วกด Apply
+![sql102](https://github.com/s6501012610033/ForSoftdev/assets/142330962/641c62ca-b707-4f26-871e-f9835d8f5730)
+
+3. เมื่อเสร็จสิ้นก็จะปรากฏ Schemas ใหม่ขึ้นมาดังรูป
+![sql103](https://github.com/s6501012610033/ForSoftdev/assets/142330962/c3421fee-a086-4741-bc29-70374fb84c25)
+
+4. 
