@@ -119,8 +119,14 @@
 # การ Filter เลือกชุดข้อมูลจากตารางที่ต้องการ
 
 1. เลือกแสดงข้อมูลเฉพาะที่ IS_PREMIUM = 1
-![sql109](https://github.com/s6501012610033/ForSoftdev/assets/142330962/eed5279d-d20b-42f3-8293-ac88746fab22)
+![sql201](https://github.com/s6501012610033/ForSoftdev/assets/142330962/eed5279d-d20b-42f3-8293-ac88746fab22)
 
 # การ Join หรือ Merge ตารางตั้งแต่สองตารางขึ้นไป
 
-1. 
+1. join สองตารางดังรูป
+![sql301](https://github.com/s6501012610033/ForSoftdev/assets/142330962/2ab76d71-9c66-4a28-8943-cd5d1fbb0e9b)
+
+# การ Format ข้อมูลด้วย Special Function
+
+1. Format ข้อมูลเป็น DATE ดังรูป
+![sql401](https://github.com/s6501012610033/ForSoftdev/assets/142330962/09b42f4e-3174-4c02-af13-435e0ed9b8ad)
