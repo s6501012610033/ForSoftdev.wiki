@@ -118,12 +118,12 @@
 
 # การ Filter เลือกชุดข้อมูลจากตารางที่ต้องการ
 
-1. เลือกแสดงข้อมูลเฉพาะที่ IS_PREMIUM = 1
+1. เลือกแสดงข้อมูลของ accounts เฉพาะที่ IS_PREMIUM = 1 ดังรูป
 ![sql201](https://github.com/s6501012610033/ForSoftdev/assets/142330962/eed5279d-d20b-42f3-8293-ac88746fab22)
 
 # การ Join หรือ Merge ตารางตั้งแต่สองตารางขึ้นไป
 
-1. join สองตารางดังรูป
+1. join ตาราง accounts และ premium ที่มี ACCOUNT_ID ตรงกัน ดังรูป
 ![sql301](https://github.com/s6501012610033/ForSoftdev/assets/142330962/2ab76d71-9c66-4a28-8943-cd5d1fbb0e9b)
 
 # การ Format ข้อมูลด้วย Special Function
