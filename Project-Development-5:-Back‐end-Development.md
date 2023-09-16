@@ -107,4 +107,9 @@
 5. พิมพ์ชื่อตารางที่ต้องการ แล้วสร้างคอลลัมน์ที่ต้องการ โดยมีหนึ่งคอลลัมน์ที่เป็น Primary Key และกด Apply
 ![sql105](https://github.com/s6501012610033/ForSoftdev/assets/142330962/366a0de8-9996-42e8-a1fa-0a47ae838ab9)
 
-6. 
+6. คลิกขวาที่ Table ใน Schemas ที่ต้องการ แล้วกด Select Rows - Limit 1000 เพื่อเพิ่มข้อมูลลงในตาราง
+![sql106](https://github.com/s6501012610033/ForSoftdev/assets/142330962/b5a3aef4-0dbc-455c-94e7-c421e3dc717a)
+
+7. กรอกข้อมูลลงในตารางตามที่ต้องการ แล้วกด Apply
+![sql107](https://github.com/s6501012610033/ForSoftdev/assets/142330962/52c8c788-b3d8-4834-9db5-a0ffb421c0a6)
+
