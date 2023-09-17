@@ -10,3 +10,9 @@
 3. เมื่อเสร็จสิ้นก็จะขึ้นหน้าดังกล่าว
 ![sql4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/088063bb-99d9-40de-a1b6-4a4bdc67b0e5)
 
+# การเขียน SQL
+
+1. กด start ที่ Apache และ MySQL เมื่อขึ้นสีเขียวทั้งคู่แล้วก็กด admin ที่ MySQL เพื่อสร้างฐานข้อมูล
+![sql4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/633dc297-206f-4d02-8a5b-8af113afb328)
+
+2. 
