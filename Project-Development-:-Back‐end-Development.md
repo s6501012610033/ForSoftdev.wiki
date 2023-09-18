@@ -33,3 +33,11 @@
 6. เขียน API เพื่อลบข้อมูลในตารางที่มีอีเมลที่กำหนด
 ![sql17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/95afb1e4-de9c-44e3-837a-6885ef4681a8)
 ![sql18](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4d1db9f8-a194-48ae-9073-90faacd80c5c)
+
+# การทดสอบระบบ
+
+1. การ Filter เลือกเฉพาะบัญชีที่ใช้เวอร์ชั่น premium (หรือ IS_PREMIUM = 1)เท่านั้น
+![sql19](https://github.com/s6501012610033/ForSoftdev/assets/142330962/b678b6a3-f9b6-4a3d-875e-0f8d02afae35)
+![sql20](https://github.com/s6501012610033/ForSoftdev/assets/142330962/151367e3-a7cc-42db-8d64-d9892a29e0ba)
+![sql21](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3945b272-f420-4b7f-8c1e-807af6c9b3c6)
+
