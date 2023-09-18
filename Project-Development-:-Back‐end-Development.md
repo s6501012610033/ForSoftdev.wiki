@@ -18,4 +18,17 @@
 2. สร้างตาราง premium เพื่อเก็บข้อมูลของผู้ใช้งานที่สมัคร premium หรือเคยสมัครมาก่อน
 ![sql13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/06ff5bfb-1335-460b-8b91-d78cf74d49dd)
 
-3. 
+3. เขียน API เพื่อสร้าง account ใหม่
+![sql14](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3c495e17-505e-4963-8a06-05304a2b8356)
+![sql7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/218107e2-fcff-4576-b817-4cbcca5a8213)
+
+4. เขียน API เพื่ออ่านข้อมูลที่มีอยู่ในตาราง
+![sql15](https://github.com/s6501012610033/ForSoftdev/assets/142330962/66f78ce0-cabd-4d24-a75d-16f05671591d)
+![sql8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/49387cb9-c52c-4e94-a4f3-9f03c023267c)
+
+5. เขียน API เพื่ออัพเดต password
+![sql16](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fca83785-f4ad-4bc6-bb6a-fa97750069a9)
+![sql10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/616b29f2-4374-448d-bc3a-19028f53cf8c)
+
+6. เขียน API เพื่อลบข้อมูลในตารางที่มีอีเมลที่กำหนด
+![sql17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/95afb1e4-de9c-44e3-837a-6885ef4681a8)
