@@ -32,3 +32,4 @@
 
 6. เขียน API เพื่อลบข้อมูลในตารางที่มีอีเมลที่กำหนด
 ![sql17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/95afb1e4-de9c-44e3-837a-6885ef4681a8)
+![sql18](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4d1db9f8-a194-48ae-9073-90faacd80c5c)
