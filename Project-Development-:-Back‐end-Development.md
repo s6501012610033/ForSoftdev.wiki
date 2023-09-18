@@ -12,10 +12,10 @@
 
 # การเขียน SQL และ API
 
-1. สร้างตาราง account เพื่อเก็บข้อมูลบัญชีของผู้ใช้งานทั้งหมด
+1. สร้างตาราง account เพื่อเก็บข้อมูลบัญชีของผู้ใช้งานทั้งหมด โดยมี ACCOUNT_ID เป็น PRIMARY KEY, ACCOUNT_EMAIL ใช้เก็บอีเมลของผู้ใช้, ACCOUNT_PASSWORD ใช้เก็บพาสเวิร์ดของผู้ใช้, WEIGHT ใช้เก็บน้ำหนักของผู้ใช้, HEIGHT ใช้เก็บส่วนสูงของผู้ใช้, BUST ใช้เก็บขนาดหน้าอกของผู้ใช้, WAIST ใช้เก็บรอบเอวของผู้ใช้, HIP ใช้เก็บขนาดสะโพกของผู้ใช้ และ IS_PREMIUM ใช้เก็บข้อมูลว่าผู้ใช้ใช้เวอร์ชั่น premium อยู่หรือไม่
 ![sql12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/6ce97b5f-6fc3-4acd-acc4-75972c5c0b4a)
 
-2. สร้างตาราง premium เพื่อเก็บข้อมูลของผู้ใช้งานที่สมัคร premium หรือเคยสมัครมาก่อน
+2. สร้างตาราง premium เพื่อเก็บข้อมูลของผู้ใช้งานที่สมัคร premium หรือเคยสมัครมาก่อน โดยมี ACCOUNT_ID เป็น PRIMARY KEY เชื่อมกับตาราง account, PAYMENT_METHOD ใช้เก็บข้อมูลว่าผู้ใช้เลือกชำระเงินช่องทางไหน, STATUS ใช้เก็บข้อมูลว่าผู้ใช้สมัคร premium อยู่หรือยกเลิก โดยจะแยกกับ IS_PREMIUM ของตารางที่แล้วเนื่องจากถึงผู้ใช้จะยกเลิก premium แล้วก็ยังคงใช้เวอร์ชั่น premium ได้จนกว่าจะหมดรอบบิล และ NEXT_BILL_DATE ใช้เก็บข้อมูลวันที่ที่จะตัดเงินอัตโนมัติของรอบถัดไป
 ![sql13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/06ff5bfb-1335-460b-8b91-d78cf74d49dd)
 
 3. เขียน API เพื่อสร้าง account ใหม่
@@ -41,3 +41,7 @@
 ![sql20](https://github.com/s6501012610033/ForSoftdev/assets/142330962/151367e3-a7cc-42db-8d64-d9892a29e0ba)
 ![sql21](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3945b272-f420-4b7f-8c1e-807af6c9b3c6)
 
+2. การ Join สองตาราง เพื่อเลือกเฉพาะบัญชีที่สมัคร premium หรือเคยสมัคร
+![sql22](https://github.com/s6501012610033/ForSoftdev/assets/142330962/abfd92ad-ee2a-498f-925a-19e3eea04c9e)
+![sql23](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fac3ad89-689f-4751-8d77-32af4d983649)
+![sql24](https://github.com/s6501012610033/ForSoftdev/assets/142330962/496bf2a4-bdb9-4e8e-8b3e-6c39a87362a1)
