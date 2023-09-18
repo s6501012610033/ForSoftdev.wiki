@@ -10,9 +10,12 @@
 3. เมื่อเสร็จสิ้นก็จะขึ้นหน้าดังกล่าว
 ![sql4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/088063bb-99d9-40de-a1b6-4a4bdc67b0e5)
 
-# การเขียน SQL
+# การเขียน SQL และ API
 
-1. กด start ที่ Apache และ MySQL เมื่อขึ้นสีเขียวทั้งคู่แล้วก็กด admin ที่ MySQL เพื่อสร้างฐานข้อมูล
-![sql4](https://github.com/s6501012610033/ForSoftdev/assets/142330962/633dc297-206f-4d02-8a5b-8af113afb328)
+1. สร้างตาราง account เพื่อเก็บข้อมูลบัญชีของผู้ใช้งานทั้งหมด
+![sql12](https://github.com/s6501012610033/ForSoftdev/assets/142330962/6ce97b5f-6fc3-4acd-acc4-75972c5c0b4a)
 
-2. 
+2. สร้างตาราง premium เพื่อเก็บข้อมูลของผู้ใช้งานที่สมัคร premium หรือเคยสมัครมาก่อน
+![sql13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/06ff5bfb-1335-460b-8b91-d78cf74d49dd)
+
+3. 
