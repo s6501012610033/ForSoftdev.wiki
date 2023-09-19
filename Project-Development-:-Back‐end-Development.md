@@ -46,6 +46,6 @@
 ![sql23](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fac3ad89-689f-4751-8d77-32af4d983649)
 ![sql24](https://github.com/s6501012610033/ForSoftdev/assets/142330962/496bf2a4-bdb9-4e8e-8b3e-6c39a87362a1)
 
-3. การ Format ข้อมูลด้วย Special Function ให้ NEXT_BILL_DATE เป็นอีก 28 วันข้างหน้าจากปัจจุบันฃ
+3. การ Format ข้อมูลด้วย Special Function โดยให้ NEXT_BILL_DATE เป็นอีก 28 วันข้างหน้าจากปัจจุบัน
 ![sql25](https://github.com/s6501012610033/ForSoftdev/assets/142330962/786af343-0066-404b-be7f-1439492fbc98)
 ![sql27](https://github.com/s6501012610033/ForSoftdev/assets/142330962/dd05a636-3a00-4f5c-8198-8cbfc65fd1ed)
