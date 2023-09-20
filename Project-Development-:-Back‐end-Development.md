@@ -18,21 +18,21 @@
 2. สร้างตาราง premium เพื่อเก็บข้อมูลของผู้ใช้งานที่สมัคร premium หรือเคยสมัครมาก่อน โดยมี ACCOUNT_ID เป็น PRIMARY KEY เชื่อมกับตาราง account, PAYMENT_METHOD ใช้เก็บข้อมูลว่าผู้ใช้เลือกชำระเงินช่องทางไหน, STATUS ใช้เก็บข้อมูลว่าผู้ใช้สมัคร premium อยู่หรือยกเลิก โดยจะแยกกับ IS_PREMIUM ของตารางที่แล้วเนื่องจากถึงผู้ใช้จะยกเลิก premium แล้วก็ยังคงใช้เวอร์ชั่น premium ได้จนกว่าจะหมดรอบบิล และ NEXT_BILL_DATE ใช้เก็บข้อมูลวันที่ที่จะตัดเงินอัตโนมัติของรอบถัดไป
 ![sql13](https://github.com/s6501012610033/ForSoftdev/assets/142330962/06ff5bfb-1335-460b-8b91-d78cf74d49dd)
 
-3. เขียน API เพื่อสร้าง account ใหม่
-![sql14](https://github.com/s6501012610033/ForSoftdev/assets/142330962/3c495e17-505e-4963-8a06-05304a2b8356)
-![sql7](https://github.com/s6501012610033/ForSoftdev/assets/142330962/218107e2-fcff-4576-b817-4cbcca5a8213)
+3. เขียน API เพื่อเชื่อมกับหน้า Sign up เพื่อใช้ในการสมัครบัญชีใหม่ โดยตรวจสอบว่ามีอีเมลดังกล่าวใน database รึยัง แล้วจึงตรวจสอบว่า password และ confirm password ตรงกันหรือไม่ ถ้าตรงกันก็จะบันทึกข้อมูลลงฐานข้อมูล
+![sql28](https://github.com/s6501012610033/ForSoftdev/assets/142330962/a61d8284-d7eb-40ed-badb-31f8013fb1e1)
+![sql29](https://github.com/s6501012610033/ForSoftdev/assets/142330962/9c986964-e57e-4cbb-b276-c36386c25bba)
 
-4. เขียน API เพื่ออ่านข้อมูลที่มีอยู่ในตาราง
-![sql15](https://github.com/s6501012610033/ForSoftdev/assets/142330962/66f78ce0-cabd-4d24-a75d-16f05671591d)
-![sql8](https://github.com/s6501012610033/ForSoftdev/assets/142330962/49387cb9-c52c-4e94-a4f3-9f03c023267c)
+4. เขียน API เพื่อเชื่อมกับหน้า Login เพื่อใช้ในการลงชื่อเข้าใช้ โดยตรวจสอบว่ามีอีเมลดังกล่าวอยู่ใน database หรือไม่แล้วจึงตรวจสอบว่า password ตรงกับในฐานข้อมูลหรือไม่ ถ้าตรงกันก็จะ Login เสร็จสิ้น
+![sql30](https://github.com/s6501012610033/ForSoftdev/assets/142330962/50d34380-0a27-492c-9a01-ed605796dc86)
 
-5. เขียน API เพื่ออัพเดต password
-![sql16](https://github.com/s6501012610033/ForSoftdev/assets/142330962/fca83785-f4ad-4bc6-bb6a-fa97750069a9)
-![sql10](https://github.com/s6501012610033/ForSoftdev/assets/142330962/616b29f2-4374-448d-bc3a-19028f53cf8c)
+5. เขียน API เพื่อเชื่อมกับหน้า Login เพื่อใช้ในปุ่ม forgot password โดยจะตรวจสอบว่ามีอีเมลดังกล่าวอยู่ในฐานข้อมูลหรือ ถ้ามีก็จะไปยังหน้า Verify reset password code ได้ และส่งรหัส OTP ไปทางอีเมล
+![sql31](https://github.com/s6501012610033/ForSoftdev/assets/142330962/ab61b701-3243-41bb-81e9-080248f00eb6)
 
-6. เขียน API เพื่อลบข้อมูลในตารางที่มีอีเมลที่กำหนด
-![sql17](https://github.com/s6501012610033/ForSoftdev/assets/142330962/95afb1e4-de9c-44e3-837a-6885ef4681a8)
-![sql18](https://github.com/s6501012610033/ForSoftdev/assets/142330962/4d1db9f8-a194-48ae-9073-90faacd80c5c)
+6. เขียน API เพื่อเชื่อมกับหน้า Verify reset password code เพื่อใช้ในการตรวจสอบ OTP โดยจะตรวจสอบว่า OTP ที่ผู้ใช้ใส่มาถูกต้องหรือไม่ ถ้าถูกต้องจึงจะไปหน้า Reset password ได้
+![sql32](https://github.com/s6501012610033/ForSoftdev/assets/142330962/40f0f1d7-500a-4a0b-bac7-5b920cae263a)
+
+7. เขียน API เพื่อเชื่อมกับหน้า Reset password เพื่อใช้ในการเปลี่ยนรหัสผ่านใหม่ โดยจะตรวจสอบว่า password และ confirm password ตรงกันหรือไม่ ถ้าตรงก็จะเปลี่ยนรหัสผ่านใหม่ได้
+![sql34](https://github.com/s6501012610033/ForSoftdev/assets/142330962/ae4677c4-d3a7-4ca7-a773-d2aa3dc1b30a)
 
 # การทดสอบระบบ
 
